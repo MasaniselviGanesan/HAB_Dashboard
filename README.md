@@ -51,3 +51,11 @@ To deploy this application to [Streamlit Cloud](https://share.streamlit.io/), fo
    TWILIO_TO="your_target_number"
    ```
 8. Click **Deploy!**
+9. ## Project Components ##
+
+This repository contains the dashboard and software components of the Smart Aquaculture Monitoring System.
+
+Note:
+- Raw datasets are not included due to project size and research constraints.
+- Hardware firmware and device-specific code are not publicly released.
+- Sample data and screenshots are provided for demonstration purposes.
